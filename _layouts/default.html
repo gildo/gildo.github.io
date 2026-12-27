@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+{% feed_meta %}
+<link rel="preload" href="{{ '/assets/recursive.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/blog.css' | relative_url }}">
+<script type="module" src="{{ '/assets/note.js' | relative_url }}"></script>
+</head>
+<body>
+{{ content }}
+</body>
+</html>

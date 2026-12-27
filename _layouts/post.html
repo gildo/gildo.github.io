@@ -1,0 +1,15 @@
+---
+layout: default
+---
+{% assign mesi = "gennaio,febbraio,marzo,aprile,maggio,giugno,luglio,agosto,settembre,ottobre,novembre,dicembre" | split: "," %}{% assign m = page.date | date: "%-m" | minus: 1 %}
+<header class="testata"><a href="{{ '/' | relative_url }}">Gildo Fiorito</a></header>
+<main>
+<h1>{{ page.title }}</h1>
+<p class="data"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%-d" }} {{ mesi[m] }} {{ page.date | date: "%Y" }}</time></p>
+<article data-note>
+{{ content }}
+</article>
+<p class="conto" data-conto aria-live="polite" hidden></p>
+{% if page.premio %}<div class="premio" data-premio hidden>{{ page.premio | markdownify }}</div>{% endif %}
+</main>
+<footer><a href="{{ '/' | relative_url }}">Tutti gli articoli</a> <a href="{{ '/feed.xml' | relative_url }}">RSS</a></footer>

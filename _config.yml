@@ -1,0 +1,12 @@
+title: Gildo Fiorito
+description: Il blog di Gildo Fiorito.
+url: https://gildo.xyz
+lang: it
+permalink: /:title/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]
